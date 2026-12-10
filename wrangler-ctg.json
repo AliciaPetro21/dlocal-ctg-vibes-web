@@ -1,0 +1,5 @@
+{
+  "name": "ctg-vibes-travel",
+  "compatibility_date": "2026-12-09",
+  "assets": { "directory": "./dist/ctg-vibes" }
+}
