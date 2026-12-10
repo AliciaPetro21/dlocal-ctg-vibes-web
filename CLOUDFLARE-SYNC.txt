@@ -1,0 +1,8 @@
+CLOUDFLARE GITHUB SYNC
+Production branch: main
+Build: node build-cloudflare.mjs
+DLocal deploy: npx wrangler deploy --config wrangler-dlocal.json
+CTG deploy: npx wrangler deploy --config wrangler-ctg.json
+DLocal URL: https://dlocal-cafe-bar.ctg-vibes.workers.dev/
+CTG URL: https://ctg-vibes-travel.ctg-vibes.workers.dev/
+Static assets only. No paid plan or custom domain contracted.
