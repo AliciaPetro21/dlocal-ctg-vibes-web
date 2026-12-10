@@ -1,4 +1,4 @@
-import { mkdir, readFile, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, writeFile, copyFile } from 'node:fs/promises';
 
 const sites = [
   ['DLocal-Cafe-Bar.html', 'dlocal'],
@@ -11,6 +11,9 @@ for (const [source, destination] of sites) {
   const output = new URL(`dist/${destination}/`, import.meta.url);
   await mkdir(output, { recursive: true });
   await writeFile(new URL('index.html', output), html);
+}
+for (const media of ['ctg-islas.mp4', 'ctg-south-beach.mp4']) {
+  await copyFile(new URL(media, import.meta.url), new URL(`dist/ctg-vibes/${media}`, import.meta.url));
 }
 console.log('Sitios estáticos preparados: dist/dlocal y dist/ctg-vibes');
 
